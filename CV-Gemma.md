@@ -24,7 +24,8 @@ Characterization of hereditary mutations in ovarian cancer
 
 ### Visiting Student at IDIBELL
 *Spain, Jul 2012 – Sep 2012*\
-**Metabolism and Cancer Laboratory**\
+**Metabolism and Cancer Laboratory**
+
 
 ## Education
 
@@ -55,7 +56,7 @@ Extraordinary Award Proves d’Accés a la Universitat. *Exam to access Universi
 *<sup>1</sup> First (co-) author. Sorted by date of publication*\
 Duran-Frigola et al. Bioactivity profile similarities to expand the repertoire of COVID-19 drugs. *J Chem Inf Model* 2020\
 Morral et al. Zonation of ribosomal RNA transcription defines a stem cell hierarchy in colorectal cancer. *Cell Stem Cell*, 2020\
-Cortina, Turon<sup>1,c</sup> et al. A genome editing approach to study cancer cells in human tumors. *EMBO Mol Med*, 2017\
+Cortina, Turon<sup>1</sup> et al. A genome editing approach to study cancer cells in human tumors. *EMBO Mol Med*, 2017\
 Gentilella et al. Autogenous control of 5’TOP mRNA stability by 40S ribosomes. *Mol Cell*, 2017
 
 ## Others
@@ -63,6 +64,7 @@ Gentilella et al. Autogenous control of 5’TOP mRNA stability by 40S ribosomes.
 ### Skills
 Languages: English (full proficiency), French (basic), Spanish (native), Catalan (native)\
 Teaching: accredited 120-hours of teaching in Genetics and Molecular Biology at the University of Barcelona\
+Management: Scientific Organizing Committee of ENABLE 2017, the First European PhD Symposium\
 Fields of research: oncology, stem cells, colorectal cancer
 
 # Circus Artist
@@ -79,15 +81,12 @@ Fields of research: oncology, stem cells, colorectal cancer
 6-month stay as a member of the administrative team (project managing) and trainer of the social circus school for kids and teenagers (10-20 years old). Teacher of aerial disciplines for performing artists.
 
 ### Aerial Acrobatics Teacher
-**Piccolo Cirkus**\
-*Barcelona, 2018-current*\
+**Piccolo Cirkus** *Barcelona, 2018-current*
 
-**Atlantis**\
-*Barcelona, 2020-current*
+**Atlantis** *Barcelona, 2020-current*
 
 ### Performing Artist
-**Cia Pols**
-*Spain, 2018-current*
+**Cia Pols** *Barcelona, 2018-current*
 
 ## Education
 ### Acrobatics
