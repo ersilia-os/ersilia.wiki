@@ -1,3 +1,4 @@
-# Home
-
-# About
+About
+* Edoardo
+* Gemma
+* Miquel
