@@ -1,1 +1,1 @@
-Ersilia Open Source Initiative | [ersilia.io](http://ersilia.io)
+Ersilia Open Source Initiative | [ersilia.io](http://ersilia.io){:target="_blank"}
