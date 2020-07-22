@@ -3,95 +3,59 @@
 Project Manager\
 <gemma@ersilia.io>
 
-> I am a Computational Biologist with a background in Chemistry. My research has been focused on data-driven Drug Discovery. My current interest is it to bring my knowledge closer to the clinics, especially in neglected areas. I spend most of my free time on fiction writing.
+> I am trained as a Molecular Biologist and my previous research has been focused on the field of cancer and stem cells. I am now committed to use my expertise for the implementation of tools that support equitable drug discovery and global health development.
 
 ## Experience
 
-### Research Associate at IRB Barcelona
-*Spain, Jan 2018 – June 2020*\
-**Structural Bioinformatics and Network Biology Laboratory**\
-Invention of a computational drug discovery platform. Supervision of PhD and MSc students
+### PhD Student at IRB Barcelona
+*Spain, Aug 2014 – Feb 2019*\
+**Colorectal Cancer Laboratory**\
+Genome-editing of human colorectal organoids to study cancer stem cells
 
-### Visiting Fellow at CIDRZ
-*Zambia, Jul 2019 – Dec 2019*\
-**Centre for Infectious Disease Research in Zambia, Central Laboratory**\
-Harmonization and large-scale analysis of clinical and laboratory data
+### Master Student at IDIBELL
+*Spain, Sep 2013 – Jul 2014*\
+**Metabolism and Cancer Laboratory**\
+Mechanisms of selective 5'TOP mRNA ribosomal translation
 
-### Post-Doctoral Researcher at IRB Barcelona
-*Spain, Feb 2016 – Dec 2017*\
-**Structural Bioinformatics and Network Biology Laboratory**\
-Development of a drug discovery protocol for the *omics* characterization of chemical libraries
+### Visiting Student at Erasmus Medical Centre
+*The Netherlands, Feb 2013 – Jul 2013*\
+**Translational Gynaecological Laboratory**\
+Characterization of hereditary mutations in ovarian cancer
 
 ### PhD Student at IRB Barcelona
 *Spain, Sept 2011 – Jan 2016*\
 **Structural Bioinformatics and Network Biology Laboratory**\
 Network biology approaches to pharmacology and drug side effects
 
-### Visiting Researcher at Manhiça Health Research Center
-*Mozambique, Sep 2015 – Dec 2015*\
-**CISM and ISGlobal**\
-Machine learning methods to determine causes of death in developing countries
-
-### Visiting Researcher at Tel Aviv University
-*Israel, Apr 2014 – Jul 2014*\
-**Eytan Ruppin’s Laboratory**\
-Genome-scale metabolic modeling of cancer
-
-### Researcher for Development at Central American University
-*El Salvador, Feb 2010 – Sep 2010*\
-**Chemical Engineering Department**\
-Water analysis and improvement of environmental factors in war refugee communities
-
-### Researcher at IQS School of Engineering
-*Spain, Feb 2009 – Jan 2010*\
-**Photochemistry Laboratory**
-Synthesis and photophysical characterization of porphyrin derivatives
-
-### Visiting student at MIT
-*USA, Jul 2009 – Sep 2009*\
-**Harvard-MIT Health Sciences and Technology Division**\
-Photodynamic treatment against atherosclerosis
-
-### Visiting student at Superior Council of Scientific Research
-*Spain, Jun 2008 – Sep 2008*\
-**Theoretical and Computational Chemistry Group**\
-Gas-phase reactivity using quantum chemistry
+### Visiting Student at IDIBELL
+*Spain, Jul 2012 – Sep 2012*\
+**Metabolism and Cancer Laboratory**\
 
 ## Education
 
 ### PhD in Biomedicine
-**Pompeu Fabra University**, *Sep 2011 – Jan 2016*\
-Cum Laude, Extraordinary Award UPF
+**University of Barcelona**, *Sep 2014 – Apr 2019*\
+Cum Laude
 
-### MSc in Bioinformatics for Health Sciences
-**Pompeu Fabra University**, *Oct 2010 – Jun 2012*\
+### MSc in Biomedicine
+**University of Barcelona**, *Sep 2013 – Jul 2014*\
+Qualification Notable
+
+### BSc in Biomedical Sciences
+**University of Barcelona**, *Sep 2009 – Jun 2013*\
 First in class. Project obtained with Honors
 
-### BSc in Organic Chemistry
-**IQS School of Engineering**, *Sep 2003 – Jun 2009*\
-First in class. Extended to obtain the IQS Chemical Engineer titulation
-
 ## Scholarships and Grants
-La Caixa BioMedTec Grant. *To foster development of the Chemical Checker*\
-EADA MAP Program. *For a spin-off proposal*\
-Lindau Nobel Laureate Meeting. *Selected Young Researcher attendee*\
-EMBO Short-term fellowship. *Stay at Tel Aviv University*\
-FEBS Short-term fellowship. *Stay at Tel Aviv University*\
 Spanish FPU fellowship. *4-year PhD funding*\
-Catalan Agency for Development Cooperation. *Selected candidate UNESCO – Ramon Llull University*\
-Seed Fund MIT – Spain and Cambra de Comerç de Barcelona Grant. *Selected candidate*\
-Collaboration Grant AGAUR. *Introduction to research at IQS School of Engineering*\
-JAE-Intro. *Introduction to research at Superior Council of Scientific Research*\
-Francesc Castelló fellowship to academic excellence. *Full tuition of my BSc in Chemistry*\
-Caixa Manresa fellowship to access University. *In recognition of high-school graduate studies*\
+Catalan government FI-AGAUR fellowship *1-year PhD funding*\
+Catalunya-La Pedrera Foundation grant for Excellence MSc. *1-year MSc funding*\
+Catalan government ERASMUS-AGAUR grant for Excellence. *6-months ERASMUS funding*\
+AECC (Spanish Association Against Cancer) fellowship. *selected student*\
 
 ## Honors and Awards
-Extraordinary Award for my PhD. *Pompeu Fabra University*\
+Extraordinary Award for my BsC. *University of Barcelona*\
 Best Poster Presentation. *2nd IRB Barcelona PhD Student Symposium*\
 Extraordinary Award Proves d’Accés a la Universitat. *Exam to access University*\
-Proves Cangur Award. *National Mathematics competition*\
-Fem Matemàtiques Award. *National Mathematics competition*\
-2nd Award Good Practices in University Cooperation for Development. *Team recognition*
 
 ## Publications
 *<sup>1</sup> First (co-) author. <sup>c</sup> Corresponding author. Sorted by date of publication*\
