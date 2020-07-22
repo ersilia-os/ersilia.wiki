@@ -1,2 +1,1 @@
-Ersilia Open Source Initiative
-[](ersilia.io)
+Ersilia Open Source Initiative | [](ersilia.io)
