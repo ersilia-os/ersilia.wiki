@@ -2,7 +2,7 @@
 
 * [Models](Models)
 
-* [Ethics](Ethics)
+* [Ethics](Diversity-and-Inclusion-Statement)
 
 * About
     - [Edoardo](CV-Edoardo)
