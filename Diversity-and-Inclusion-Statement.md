@@ -5,6 +5,6 @@ In order to proactively engage in such principles, we commit to the following st
 * Provide a flexible work schedule to support employer’s needs in terms of balancing work and family life.
 * Create a supportive work environment where creativity and one’s opinions are listened to and valued.
 * Establish partnerships with organizations and companies that uphold the same principles as EOS Initiative.
-* Ensure that diversity and inclusion initiatives and actions are communicated and the processes are transparent.\
+* Ensure that diversity and inclusion initiatives and actions are communicated and the processes are transparent.
 
 As we evolve as an organization, this policy document will be revised and updated to continuously improve in our goals.
