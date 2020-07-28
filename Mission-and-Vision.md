@@ -1,2 +1,2 @@
-Ersilia has been created to provide the scientific community with a platform that leverages the machine learning potential to aid in the drug discovery process, lowering the barrier for the discovery of new treatments.\
+Ersilia has been created to provide the scientific community with a platform that leverages the machine learning potential to aid in the drug discovery process, lowering the barrier for the development of new treatments.\
 We, Ersilia co-founders, hope, with this initiative, to pave the way towards a healthier world, with egalitarian access to treatments regardless of disease or geographic location.
