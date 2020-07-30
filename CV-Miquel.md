@@ -83,7 +83,7 @@ Seed Fund MIT – Spain and Cambra de Comerç de Barcelona Grant. *Selected cand
 Collaboration Grant AGAUR. *Introduction to research at IQS School of Engineering*\
 JAE-Intro. *Introduction to research at Superior Council of Scientific Research*\
 Francesc Castelló fellowship to academic excellence. *Full tuition of my BSc in Chemistry*\
-Caixa Manresa fellowship to access University. *In recognition of high-school graduate studies*\
+Caixa Manresa fellowship to access University. *In recognition of high-school graduate studies*
 
 ## Honors and Awards
 Extraordinary Award for my PhD. *Pompeu Fabra University*\
