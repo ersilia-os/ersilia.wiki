@@ -4,7 +4,7 @@
 
 * [Ethics](Diversity-and-Inclusion-Statement)
 
-* About
+* People
     - [Edoardo](CV-Edoardo)
     - [Gemma](CV-Gemma)
     - [Miquel](CV-Miquel)
