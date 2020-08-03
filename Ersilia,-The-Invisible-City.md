@@ -2,5 +2,5 @@ In Ersilia, to establish the relationships that sustain the city’s life, the i
 They rebuild Ersilia elsewhere. They weave a similar pattern of strings which they would like to be more complex and at the same time more regular than the other. Then they abandon it and take themselves and their houses still farther away.\
 Thus, when travelling in the territory of Ersilia, you come upon the ruins of the abandoned cities, without the walls which do not last, without the bones of the dead which the wind rolls away: spiderwebs of intricate relationships seeking a form.
 
-_Trading cities 4, p78. The Invisible Cities, Italo Calvino_
+_Trading cities 4, p78. Invisible Cities, Italo Calvino_
 
