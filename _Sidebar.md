@@ -9,4 +9,4 @@
     - [Gemma](CV-Gemma)
     - [Miquel](CV-Miquel)
 
-*[Ersilia by Italo Calvino](Ersilia,-The-Invisible-City)
+* [Ersilia by Italo Calvino](Ersilia,-The-Invisible-City)
