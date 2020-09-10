@@ -1,5 +1,11 @@
 # Containers and runtime environments
 
+Requisites:
+
+* 
+* Swagger
+* Docker
+
 ## Upload image to the Ersilia Hub
 
 ### Prepare machine
