@@ -10,4 +10,3 @@ Currently, inputs include:
 * Protein
 
 ## By field
-
