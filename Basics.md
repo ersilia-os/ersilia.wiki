@@ -97,18 +97,21 @@ By default, BentoML stores all model files in the `~/bentoml/repository/{service
 This directory contains all the code, configs and files required for deployment.
 
 ```commandline
-
+ersilia list
 ```
 
-```commandline
-docker run -v ~/bentoml:/root/bentoml \
-    -p 3000:3000 -p 50051:50051 \
-    bentoml/yatai-service
-```
+For a prettier view of the list in your browser, you can try the Yatai service as following [these instructions](https://docs.bentoml.org/en/latest/quickstart.html#save-prediction-service-for-distribution).
 
-### Rest API
+### Web based UI
+
+To start a REST API server locally, simply use the `serve` command:
 
 ```commandline
 ersilia serve eos0aaa
 ```
 
+The `eos0aaa` model is served at `localhost:5000`. You can go to [http://localhost:5000]() and use a simple UI.
+
+### Check BentoML!
+
+BentoML many more functionalities and all of those can be applied to Ersilia models. Visit the [BentoML docs](https://docs.bentoml.org/en/latest/quickstart.html) to know more.
