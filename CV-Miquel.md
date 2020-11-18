@@ -100,9 +100,12 @@ Fem Matemàtiques Award. *National Mathematics competition*\
 
 ## Publications
 *<sup>1</sup> First (co-) author. <sup>c</sup> Corresponding author. Sorted by date of publication*\
+Bertoni, Duran-Frigola<sup>1,c</sup> et al. Bioactivity descriptors for uncharacterized compounds. *BioRXiV*, 2020\
+Duran-Frigola<sup>1,c</sup> et al. Bioactivity profile similarities to expand the repertoire of COVID-19 drugs. *J Chem Inf Mod*, 2020\
+Mateo et al. Personalized cancer therapy prioritization based on driver alteration co-occurrence patterns. *Genome Med*, 2020\
 Duran-Frigola<sup>1,c</sup> et al. Extending the small molecule similarity principle to all levels of biology. *Nat Biotechnol*, 2020\
 Luck et al. A reference map of the human binary protein interactome. *Nature*, 2020\
-Mateo et al. Personalized cancer therapy prioritization based on driver alteration co-occurrence patterns. *BioRXiV*, 2019\
+Moncunill et al. Antigen-stimulated PBMC transcriptional protective signatures for malaria immunization. *Science Transl Med*, 2020\
 Duran-Frigola<sup>1,c</sup> et al. Formatting biological big data for modern machine learning in drug discovery. *WIREs Comput Mol Sci*, 2019\
 Fernandez-Torras, Duran-Frigola<sup>c</sup>, Aloy. Encircling the regions of the pharmacogenomics landscape that determine drug response. *Genome Med*, 2019\
 Persi, Duran-Frigola<sup>1</sup> et al. Systems analysis of intracellular pH vulnerabilities for cancer therapy. *Nat Commun*, 2018\
