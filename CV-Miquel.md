@@ -8,8 +8,12 @@ Co-founder and Chief Scientific Officer\
 
 ## Experience
 
+### Co-Founder and Chief Scientific Officer at Ersilia Open Source Initiative
+*UK, Jul 2020 – Present*\
+Development of an open-source drug discovery platform to foster the impact of artificial intelligence in global health
+
 ### Research Associate at IRB Barcelona
-*Spain, Jan 2018 – June 2020*\
+*Spain, Jan 2018 – Jun 2020*\
 **Structural Bioinformatics and Network Biology Laboratory**\
 Invention of a computational drug discovery platform. Supervision of PhD and MSc students
 
@@ -45,7 +49,7 @@ Water analysis and improvement of environmental factors in war refugee communiti
 
 ### Researcher at IQS School of Engineering
 *Spain, Feb 2009 – Jan 2010*\
-**Photochemistry Laboratory**
+**Photochemistry Laboratory**\
 Synthesis and photophysical characterization of porphyrin derivatives
 
 ### Visiting student at MIT
@@ -154,6 +158,10 @@ MalariaX: Defeating Malaria from Genes to the Globe. *Issued by Harvard, complet
 ### Contracts
 Medical informatics consultancy for CIDRZ\
 Computational drug discovery consultancy for several pharma and biotech companies, including Janssen, Almirall, Anaxomics, Omnia and Nostrum BioDiscovery
+Capacity building consultancy for University of Bern\
+
+### Reviewer
+European Journal of Pharmacology, Bioinformatics, PLoS Computational Biology, PLoS One, MDPI Molecules, Scientific Data
 
 ## Fiction writing
 
@@ -164,7 +172,10 @@ La concavitat de l’horitzó, Cinc indicis… (Short stories in 24 contes al di
 
 ### Education
 
-#### Master in Creative Writing
+#### Bachelor's in Humanities
+Universitat Oberta de Catalunya (UOC). *Since Sept 2020*
+
+#### Master's in Creative Writing
 Barcelona School of Management, Pompeu Fabra University. *Oct 2016 – Sep 2017*
 
 #### Creative Writing School

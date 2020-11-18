@@ -1,10 +1,8 @@
-# Containers and runtime environments
+# Containers
 
-Requisites:
+Ersilia relies on Docker containers.
+Ersilia stores containers at [Docker Hub](https://hub.docker.com/orgs/ersiliaos).
 
-* 
-* Swagger
-* Docker
 
 ## Upload image to the Ersilia Hub
 
@@ -33,7 +31,7 @@ docker build -t $DOCKER_ACC/$DOCKER_REPO:$IMG_TAG .
 ### Push image
 
 ```
-sudo docker push $DOCKER_ACC/$DOCKER_REPO:$IMG_TAG
+docker push $DOCKER_ACC/$DOCKER_REPO:$IMG_TAG
 ```
 
 ### 
