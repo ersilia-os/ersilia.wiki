@@ -7,6 +7,9 @@ Co-founder and Project Manager\
 
 ## Experience
 
+### EOSI Project Manager
+*UK, 2020 – current*\
+
 ### PhD Student at IRB Barcelona
 *Spain, Aug 2014 – Feb 2019*\
 **Colorectal Cancer Laboratory**\
@@ -48,8 +51,8 @@ Catalan government ERASMUS-AGAUR grant for Excellence. *6-months ERASMUS funding
 AECC (Spanish Association Against Cancer) fellowship. *selected student*
 
 ## Honors and Awards
+Extraordinary Award for the PhD thesis. *University of Barcelona*\
 Extraordinary Award for my BsC. *University of Barcelona*\
-Best Poster Presentation. *2nd IRB Barcelona PhD Student Symposium*\
 Extraordinary Award Proves d’Accés a la Universitat. *Exam to access University*
 
 ## Publications
